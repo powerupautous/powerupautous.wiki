@@ -1,4 +1,4 @@
-_** Power window issues can happen at the worst possible moment, but understanding the causes helps you respond quickly. Tampa drivers should address these problems promptly to avoid further damage and keep their vehicle secure and comfortable.**_
+_**Power window issues can happen at the worst possible moment, but understanding the causes helps you respond quickly. Tampa drivers should address these problems promptly to avoid further damage and keep their vehicle secure and comfortable.**_
 
 ![alt](https://assets.sutori.com/user-uploads/image/670bd8f9-3cc4-40b7-adac-d5f6ff1691a4/imgi_15_1934-Ford-Brandon-FL-power-window-repair.jpeg)
 
