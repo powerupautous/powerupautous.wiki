@@ -102,7 +102,7 @@ These are short-term measures only. A professional repair restores both security
 
 **Getting Your Window Fixed**
 
-A failed power window usually traces back to the switch, motor or regulator, and an accurate diagnosis keeps repair costs reasonable. Choosing car window repair Tampa technicians who come to you also saves time. To schedule a mobile repair or get a free estimate, [_**Contact**_](https://powerupauto.com/contact/) Power Up Auto at [_**(813) 875-8866**_] for Hillsborough, Pasco, Manatee and Sarasota counties, or [_**(727) 410-9995**_] for Pinellas County. Hours are Monday through Saturday from 5 a.m. to 10 p.m. and Sunday from 8 a.m. to 10 p.m.
+A failed power window usually traces back to the switch, motor or regulator, and an accurate diagnosis keeps repair costs reasonable. Choosing car window repair Tampa technicians who come to you also saves time. To schedule a mobile repair or get a free estimate, [_**Contact**_](https://powerupauto.com/contact/) Power Up Auto at _**(813) 875-8866**_ for Hillsborough, Pasco, Manatee and Sarasota counties, or _**(727) 410-9995**_ for Pinellas County. Hours are Monday through Saturday from 5 a.m. to 10 p.m. and Sunday from 8 a.m. to 10 p.m.
 
 [_**Frequently Asked Questions**_](https://powerupauto.com/faq/)
 
